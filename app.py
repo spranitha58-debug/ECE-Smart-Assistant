@@ -6,7 +6,6 @@ st.set_page_config(
     page_icon="🤖"
 )
 
-
 st.title("ECE Smart Assistant 🤖")
 st.write("Your Engineering Learning Companion")
 
